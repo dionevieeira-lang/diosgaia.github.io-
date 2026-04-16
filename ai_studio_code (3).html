@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precious Land - Unlocking Land Value</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS Styles -->
+    <style>
+        /* =========================================
+           Reset e Configurações Globais
+           ========================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #152323;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* =========================================
+           Seção Hero (Capa)
+           ========================================= */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #d8cab7; /* Placeholder para foto de paisagem */
+            opacity: 0.3;
+            z-index: -1;
+        }
+
+        .hero-content {
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            color: #d8cab7;
+        }
+
+        /* Botão Padrão */
+        .cta-button {
+            background-color: #de8007;
+            color: #ffffff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #ffcc81;
+        }
+
+        /* =========================================
+           Seção Approach (A Abordagem)
+           ========================================= */
+        .approach {
+            padding: 100px 0;
+            background-color: #152323;
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-top: 40px; /* Adicionado um respiro após o título h2 */
+        }
+
+        .approach-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .approach-item h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ffcc81;
+        }
+
+        .approach-item p {
+            font-size: 1.1rem;
+            color: #d8cab7;
+        }
+
+        .approach-image {
+            height: 300px;
+            background-color: #d8cab7; /* Placeholder */
+            border: 2px solid #ffcc81;
+        }
+
+        /* =========================================
+           Seção Board (Diretoria)
+           ========================================= */
+        .board {
+            padding: 100px 0;
+            background-color: #152323;
+        }
+
+        .board-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            margin-top: 40px; /* Adicionado um respiro após o título h2 */
+        }
+
+        .board-card {
+            background-color: #ffffff;
+            color: #152323;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .board-photo {
+            height: 200px;
+            background-color: #d8cab7; /* Placeholder */
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .board-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .board-card p {
+            font-size: 1rem;
+            color: #152323;
+        }
+
+        /* =========================================
+           Seção Partnership (Parceria)
+           ========================================= */
+        .partnership {
+            padding: 100px 0;
+            background-color: #152323;
+            text-align: center;
+        }
+
+        .partnership h2 {
+            font-size: 3rem;
+            margin-bottom: 40px;
+            color: #ffffff;
+        }
+
+        .partnership p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #d8cab7;
+        }
+
+        /* =========================================
+           Rodapé (Footer)
+           ========================================= */
+        .footer {
+            padding: 50px 0;
+            background-color: #152323;
+            text-align: center;
+        }
+
+        .footer h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .footer .cta-button {
+            margin-top: 20px;
+            display: inline-block; /* Garante o alinhamento correto da margem no botão */
+        }
+
+        /* =========================================
+           Responsividade (Celulares e Tablets)
+           ========================================= */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+            .board-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Capa Principal -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content container">
+            <h1>Unlocking the True Value of Land</h1>
+            <p>Maximize ROI through strategic land valuation and business structuring tailored for international landowners.</p>
+            <a href="#" class="cta-button">Schedule a Consultation</a>
+        </div>
+    </section>
+
+    <!-- A Abordagem -->
+    <section class="approach container">
+        <h2>The Precious Approach</h2>
+        <div class="approach-grid">
+            
+            <!-- Linha 1 -->
+            <div class="approach-item">
+                <h3>01. Due Diligence</h3>
+                <p>Comprehensive analysis of legal, environmental, and market factors to ensure informed decisions.</p>
+            </div>
+            <div class="approach-image"></div>
+            
+            <!-- Linha 2 (Invertida: Imagem primeiro, texto depois) -->
+            <div class="approach-image"></div>
+            <div class="approach-item">
+                <h3>02. Economic Prognosis</h3>
+                <p>Data-driven forecasts on land appreciation and investment potential.</p>
+            </div>
+            
+            <!-- Linha 3 -->
+            <div class="approach-item">
+                <h3>03. Strategic Valuation</h3>
+                <p>Precise valuation models to unlock hidden value and optimize asset performance.</p>
+            </div>
+            <div class="approach-image"></div>
+
+        </div>
+    </section>
+
+    <!-- Diretoria -->
+    <section class="board container">
+        <h2>The Board</h2>
+        <div class="board-grid">
+            
+            <!-- Membro 1 -->
+            <div class="board-card">
+                <div class="board-photo"></div>
+                <h3>Cândido Azeredo</h3>
+                <p>Head of Territorial Intelligence & Design - USP, 25+ years exp</p>
+            </div>
+            
+            <!-- Membro 2 -->
+            <div class="board-card">
+                <div class="board-photo"></div>
+                <h3>Fabrício Vieira</h3>
+                <p>Head of Corporate Finance & Valuation - USP, Sciences Po, ex-Itaú Private Bank</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modelo de Parceria -->
+    <section class="partnership container">
+        <h2>The Partnership Model</h2>
+        <p>Our 'Skin in the Game' approach ensures alignment with your interests, offering exclusive partnerships focused on long-term ROI and structured business growth.</p>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer container">
+        <h2>Ready to maximize your asset's value?</h2>
+        <a href="#" class="cta-button">Contact Us</a>
+    </footer>
+
+</body>
+</html>
